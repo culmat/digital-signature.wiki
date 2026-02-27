@@ -73,7 +73,6 @@ See [Atlassian's data residency documentation](https://www.atlassian.com/trust/p
 
 - When a Confluence page is **moved to trash**, associated signatures are soft-deleted (marked for removal)
 - When a page is **permanently deleted**, all associated signatures are permanently removed
-- **Site administrators** can delete all signature data at any time via the [Admin Dashboard](Admin-Dashboard)
 - Admins can also export and restore data via the Admin Dashboard's backup feature
 
 ---
