@@ -33,3 +33,11 @@
 | [Admin Dashboard](Admin-Dashboard) | Backup, restore, statistics, and data management |
 | [How it works](How-it-works) | Why signatures are immutable and why content lives in the macro |
 | [Migrating from Server/DC](Migrating-from-Server) | What changed, what was removed, and how to re-create your macros |
+
+## Trust & Legal
+
+|  |  |
+|------|-------------|
+| [Trust Center](Trust-Center) | Security, data practices, privacy, compliance, and support |
+| [Privacy Policy](Privacy-Policy) | What data is collected, where it is stored, and GDPR rights |
+| [Terms](Terms) | End user terms, governing law, and support terms |
