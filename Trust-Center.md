@@ -89,9 +89,10 @@ See [Atlassian's data residency documentation](https://www.atlassian.com/trust/p
 
 | | |
 |--|--|
-| Contact | [culm@culm.at](mailto:culm@culm.at) |
-| Response target | 5 business days |
-| SLA | No formal SLA |
+| Email | [culm@culm.at](mailto:culm@culm.at) |
+| Issue Tracker | [Know issues](https://github.com/culmat/digital-signature/issues) |
+| Business hours | Mon–Fri, 09:00–17:00 CET |
+| Response SLA | 5 business days |
 
 ---
 

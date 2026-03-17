@@ -26,7 +26,7 @@ The "Governing Law" (as defined in Section 19.2 of the Standard Agreement) is th
 
 ## Support
 
-Support requests may be sent to [culm@culm.at](mailto:culm@culm.at). The Provider will use reasonable efforts to respond within 5 business days. No formal SLA is provided.
+Support requests may be sent to [culm@culm.at](mailto:culm@culm.at) or filed via the [isue tracker](https://github.com/culmat/digital-signature/issues). The Provider will respond within 5 business days (Mon–Fri, 09:00–17:00 CET).
 
 ## Data Processing
 
