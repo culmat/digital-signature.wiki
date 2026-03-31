@@ -38,10 +38,12 @@ To restrict signing, use one or more of these options:
 |-------|-------------|
 | **Signers** | Named Confluence users. Added via the user picker. |
 | **Signer Groups** | Atlassian group IDs, one per line. Find group IDs in Atlassian Admin → Groups. Note: these are group IDs (UUIDs), not group names. |
-| **Allow page viewers to sign** (`inheritViewers`) | Any user with view permission on the page can sign. |
-| **Allow page editors to sign** (`inheritEditors`) | Any user with edit permission on the page can sign. |
+| **Allow page viewers to sign** (`inheritViewers`) | Any user with view permission on the page can sign. This is the key access-control feature: restrict the page and every authorized viewer automatically becomes a signer. **Does not include page editors** — use the editor option below to add them separately. |
+| **Allow page editors to sign** (`inheritEditors`) | Any user with edit permission on the page can sign. This is a convenience option since editors can already change the signature settings. Especially useful in combination with the viewer option above to also include yourself or the team managing the page as signers. |
 
 Multiple options can be combined—a user can sign if they match *any* of the configured restrictions.
+
+> **Tip — combining viewers and editors:** Restrict your page to a set of viewers, enable "Allow page viewers to sign", and also enable "Allow page editors to sign" to include yourself (or the admin team) among the signers. Viewers and editors are treated as independent lists, so you can add or remove each group separately.
 
 ---
 
@@ -84,7 +86,8 @@ You cannot sign the same contract twice. If the contract content changes, your p
 The button is shown if:
 - You are listed as a named signer, **or**
 - You are a member of one of the configured signer groups, **or**
-- You have the relevant page permission (view or edit) and the corresponding inheritance option is enabled, **or**
+- "Allow page viewers to sign" is enabled and you have view permission on the page (editors are **not** included — they must be enabled separately), **or**
+- "Allow page editors to sign" is enabled and you have edit permission on the page, **or**
 - No restrictions are set (petition mode — any logged-in user can sign)
 
 …and:
