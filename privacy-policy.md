@@ -1,3 +1,10 @@
+---
+title: Privacy Policy
+description: What data is collected, where it is stored, and GDPR rights.
+section: digital-signature
+order: 70
+---
+
 # Privacy Policy
 
 **Digital Signature for Confluence**
@@ -5,9 +12,9 @@
 ## Provider and Contact
 
 | | |
-|--|--|
+| --- | --- |
 | Name | Matthias Cullmann |
-| Contact | [culm@culm.at](mailto:culm@culm.at) |
+| Contact | <culm@culm.at> |
 | Website | [culm.at](https://culm.at) |
 
 ## How the App Works
@@ -19,7 +26,7 @@ Digital Signature for Confluence is a Confluence Cloud macro that allows users t
 The app stores the following data in Forge SQL (a per-installation database hosted by Atlassian):
 
 | Data | Purpose |
-|------|---------|
+| --- | --- |
 | Atlassian account IDs | Identify who signed a document. These are opaque platform identifiers, not names or email addresses. |
 | Signature timestamps | Record when each signature was made. |
 | Confluence page IDs | Associate signatures with the correct page. |
@@ -32,7 +39,7 @@ The app stores the following data in Forge SQL (a per-installation database host
 - No cookies
 - No data is sent to external services
 
-Email addresses may be fetched on-demand from the Confluence API when a user clicks "Email signers" or "Email pending signers". These addresses are used to build a mailto: link in the browser and are never stored by the app.
+Email addresses may be fetched on-demand from the Confluence API when a user clicks "Email signers" or "Email pending signers". These addresses are used to build a `mailto:` link in the browser and are never stored by the app.
 
 ## Where Data Is Stored
 
@@ -65,7 +72,7 @@ This policy may be updated to reflect changes in the app's functionality or appl
 
 ## Contact
 
-For questions about this privacy policy or the app's data practices, contact [culm@culm.at](mailto:culm@culm.at).
+For questions about this privacy policy or the app's data practices, contact <culm@culm.at>.
 
 ---
 

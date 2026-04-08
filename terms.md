@@ -1,3 +1,11 @@
+---
+title: End User Terms
+description: End user terms, governing law, and support terms.
+section: digital-signature
+order: 80
+slug: terms
+---
+
 # End User Terms
 
 **Digital Signature for Confluence**
@@ -11,14 +19,14 @@ The following Provider-Specific Terms apply in addition to the Standard Agreemen
 ## Provider
 
 | | |
-|--|--|
+| --- | --- |
 | Name | Matthias Cullmann |
-| Contact | [culm@culm.at](mailto:culm@culm.at) |
+| Contact | <culm@culm.at> |
 | Website | [culm.at](https://culm.at) |
 
 ## Product
 
-Digital Signature for Confluence — a Confluence Cloud macro that enables users to digitally sign documents within Confluence pages.
+Digital Signature for Confluence - a Confluence Cloud macro that enables users to digitally sign documents within Confluence pages.
 
 ## Governing Law and Courts
 
@@ -26,7 +34,7 @@ The "Governing Law" (as defined in Section 19.2 of the Standard Agreement) is th
 
 ## Support
 
-Support requests may be sent to [culm@culm.at](mailto:culm@culm.at) or filed via the [isue tracker](https://github.com/culmat/digital-signature/issues). The Provider will respond within 5 business days (Mon–Fri, 09:00–17:00 CET).
+Support requests may be sent to <culm@culm.at> or filed via the [issue tracker](https://github.com/culmat/digital-signature/issues). The Provider will respond within 5 business days (Mon-Fri, 09:00-17:00 CET).
 
 ## Data Processing
 
@@ -34,7 +42,7 @@ The app runs entirely on the Atlassian Forge platform. All data is stored in Atl
 
 Atlassian's data processing terms govern the processing of customer data. No separate Data Processing Addendum is required.
 
-See the [Privacy Policy](Privacy-Policy) for details on what data the app stores.
+See the [Privacy Policy](privacy-policy.html) for details on what data the app stores.
 
 ## Security Measures
 

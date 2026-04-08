@@ -1,6 +1,14 @@
+---
+title: Digital Signature for Confluence
+description: Collect immutable signatures directly on Confluence pages.
+section: digital-signature
+order: 1
+slug: index
+---
+
 # Digital Signature for Confluence
 
-**Digital Signature** lets teams collect legally-traceable, immutable signatures directly on Confluence pages. Contracts live inside the macro — not in the page body — so signatures only depend on the exact wording of the contract title and content.
+**Digital Signature** lets teams collect legally-traceable, immutable signatures directly on Confluence pages. Contracts live inside the macro - not in the page body - so signatures only depend on the exact wording of the contract title and content.
 
 ## How it works
 
@@ -13,31 +21,48 @@
 ## Features at a glance
 
 - Restrict signing to named users, Confluence groups, or page permission holders. Ideal for NDAs.
-- **Petition mode** — leave restrictions empty to let any logged-in user sign
-- Cap the total number of signatures with **Maximum Signatures**. Ideal for binding sign up for limit resources like workshops.
+- **Petition mode** - leave restrictions empty to let any logged-in user sign
+- Cap the total number of signatures with **Maximum Signatures**. Ideal for binding sign up for limited resources like workshops.
 - Control who can see the signer and pending-signer lists
 - Scales to hundreds of signatures per contract
 - Email signers or pending signers directly from the macro
 - Standard Confluence PDF and Word exports include the signature panel
 - Full Atlassian hosted and compliant with regulations
 
-**For Confluence administrators:**
-- Admin dashboard with statistics, backup and restore.
+**For Confluence administrators:** Admin dashboard with statistics, backup and restore.
 
 ## Read on
 
-|  |  |
-|------|-------------|
-| [Installation](Installation) | Install from the Marketplace and add the macro to a page |
-| [Using the Macro](Using-the-Macro) | Configuration reference and signing walkthrough |
-| [Admin Dashboard](Admin-Dashboard) | Backup, restore, statistics, and data management |
-| [How it works](How-it-works) | Why signatures are immutable and why content lives in the macro |
-| [Migrating from Server/DC](Migrating-from-Server) | What changed, what was removed, and how to re-create your macros |
+- [Installation](/digital-signature/installation)
+
+Install from the Marketplace and add the macro to a page
+
+- [Using the Macro](/digital-signature/using-the-macro)
+
+Configuration reference and signing walkthrough
+
+- [Admin Dashboard](/digital-signature/admin-dashboard)
+
+Backup, restore, statistics, and data management
+
+- [How it works](/digital-signature/how-it-works)
+
+Why signatures are immutable and why content lives in the macro
+
+- [Migrating from Server/DC](/digital-signature/migrating-from-server)
+
+What changed, what was removed, and how to re-create your macros
 
 ## Trust & Legal
 
-|  |  |
-|------|-------------|
-| [Trust Center](Trust-Center) | Security, data practices, privacy, compliance, and support |
-| [Privacy Policy](Privacy-Policy) | What data is collected, where it is stored, and GDPR rights |
-| [Terms](Terms) | End user terms, governing law, and support terms |
+- [Trust Center](/digital-signature/trust-center)
+
+Security, data practices, privacy, compliance, and support
+
+- [Privacy Policy](/digital-signature/privacy-policy)
+
+What data is collected, where it is stored, and GDPR rights
+
+- [Terms](/digital-signature/terms)
+
+End user terms, governing law, and support terms
