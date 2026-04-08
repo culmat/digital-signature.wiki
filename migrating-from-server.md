@@ -1,10 +1,3 @@
----
-title: Migrating from Server / Data Center
-description: What changed, what was removed, and how to re-create your macros.
-section: digital-signature
-order: 50
-slug: migrating-from-server
----
 
 # Migrating from Server / Data Center
 

@@ -1,9 +1,3 @@
----
-title: Privacy Policy
-description: What data is collected, where it is stored, and GDPR rights.
-section: digital-signature
-order: 70
----
 
 # Privacy Policy
 

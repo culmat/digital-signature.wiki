@@ -1,9 +1,3 @@
----
-title: Using the Macro
-description: Configuration reference and signing walkthrough.
-section: digital-signature
-order: 20
----
 
 # Using the Macro
 

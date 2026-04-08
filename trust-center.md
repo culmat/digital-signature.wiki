@@ -1,9 +1,3 @@
----
-title: Trust Center
-description: Security, data practices, privacy, compliance, and support.
-section: digital-signature
-order: 60
----
 
 # Trust Center
 

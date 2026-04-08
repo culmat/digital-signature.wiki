@@ -1,9 +1,3 @@
----
-title: How it works
-description: Why signatures are immutable and why content lives in the macro.
-section: digital-signature
-order: 40
----
 
 # How it works
 

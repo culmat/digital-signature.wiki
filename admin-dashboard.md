@@ -1,9 +1,3 @@
----
-title: Admin Dashboard
-description: Backup, restore, statistics, and data management.
-section: digital-signature
-order: 30
----
 
 # Admin Dashboard
 

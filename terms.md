@@ -1,10 +1,3 @@
----
-title: End User Terms
-description: End user terms, governing law, and support terms.
-section: digital-signature
-order: 80
-slug: terms
----
 
 # End User Terms
 
