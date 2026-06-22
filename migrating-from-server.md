@@ -81,7 +81,7 @@ Signature history from Server can be migrated to Cloud using the Atlassian Cloud
 
 **Server/DC side:**
 - Confluence **9.x** (Server or Data Center) — verified for this migration flow. Earlier versions (7.x / 8.x) may work but are not tested. **Confluence 10.x is not supported.**
-- Digital Signature plugin **9.4.4** — pinned; this build contains the CMA migration listener and is the one verified against the steps below.
+- Digital Signature plugin **9.2.0** — pinned; this build contains the CMA migration listener and is the one verified against the steps below.
 - Confluence admin access (to install the plugin and run CMA).
 
 **Cloud side:**
@@ -94,7 +94,7 @@ The plugin is not on the Atlassian Marketplace (Server/DC EOL prevents republish
 
 | Confluence version |  Download |
 | --- | --- |
-| Confluence 9.x (Server or DC) | [digital-signature-9.4.4.jar](https://baloise.github.io/digital-signature/9.4.4/digital-signature-9.4.4.jar) |
+| Confluence 9.x (Server or DC) | [digital-signature-9.2.0.jar](https://baloise.github.io/digital-signature/9.2.0/digital-signature-9.2.0.jar) |
 
 Older release folders (`7.0.x`, `9.1.0`) remain under `https://baloise.github.io/digital-signature/<version>/` for reference, but they predate the CMA migration listener and will not work for the migration flow below.
 
@@ -104,7 +104,7 @@ To install:
 2. Upload the jar you downloaded.
 3. **Data Center only:** the UPM shows a "This app is not an approved Data Center app" warning because the jar is not listed on the Marketplace. Click **Continue / Upload anyway** to proceed.
 4. After upload the app may be installed but **disabled** on Data Center. Open **Manage apps → User-installed apps**, locate *digital-signature*, and click **Enable** (and **Enable** again on any disabled modules underneath) before continuing to Step 1.
-5. Verify: the plugin appears in the user-installed list at version `9.4.4` with status **Enabled**. You're now ready for CMA dev mode.
+5. Verify: the plugin appears in the user-installed list at version `9.2.0` with status **Enabled**. You're now ready for CMA dev mode.
 
 ### Step 1: Enable CMA dev mode
 
