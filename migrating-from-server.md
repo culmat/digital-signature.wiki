@@ -44,7 +44,7 @@ Signing on Cloud is exactly as before: open the page, read the contract, click *
 
 Right after a space is migrated, a contract may show a blue notice instead of its text:
 
-![Convert this page prompt on a migrated contract](img/page_editor_convert.png)
+![Convert this page prompt on a migrated contract](https://raw.githubusercontent.com/wiki/culmat/digital-signature/img/page_editor_convert.png)
 
 This means the macro was migrated from Confluence Server and needs a **one-time conversion** before it can show its contract text and signatures. Click **Convert this page**.
 
@@ -103,7 +103,7 @@ The macro conversion tool detects locked Server macros and sets `maxSignatures=0
 
 Once a site admin has run the CMA migration (see the last section), the migrated macros in your space still carry Server-format markup and need converting to Forge ADF. You can do this for your whole space from **Space settings → Integrations → Digital Signature → Migration**:
 
-![Space settings Migration tab: scan and Convert All](img/space_admin_migration.png)
+![Space settings Migration tab: scan and Convert All](https://raw.githubusercontent.com/wiki/culmat/digital-signature/img/space_admin_migration.png)
 
 1. Click **Scan for Legacy Macros** — read-only; lists every page in this space with unconverted macros.
 2. Review the table, then click **Convert All**. Pages are converted one at a time; a partial failure never affects already-converted pages, and every page keeps its history.
@@ -114,7 +114,7 @@ Once a site admin has run the CMA migration (see the last section), the migrated
 
 The **Statistics** tab shows the contract and signature counts for the current space:
 
-![Space settings Statistics tab](img/space_admin_stats.png)
+![Space settings Statistics tab](https://raw.githubusercontent.com/wiki/culmat/digital-signature/img/space_admin_stats.png)
 
 Compare these to your Server figures to confirm everything came across.
 
@@ -194,7 +194,7 @@ Migrated pages have Server-format XML that Forge can't render, so the macro form
 
 The Forge app includes a built-in migration tool on the admin settings page:
 
-![Confluence admin: Digital Signature Admin → Migration tab](img/instance_admin_migration.png)
+![Confluence admin: Digital Signature Admin → Migration tab](https://raw.githubusercontent.com/wiki/culmat/digital-signature/img/instance_admin_migration.png)
 
 1. Open **Confluence administration → Apps → Digital Signature Admin**.
 2. Go to the **Migration** tab.
