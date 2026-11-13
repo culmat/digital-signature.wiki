@@ -69,7 +69,7 @@ Re-create your macros using the new parameter names and formats:
 | `title` | `panelTitle` | Renamed |
 | `signers` | `signers` | Server used usernames; Cloud uses Atlassian account IDs |
 | `signerGroups` | `signerGroups` | Server used group names; Cloud uses group IDs (UUIDs) |
-| `inheritSigners` (enum) | `inheritViewers` + `inheritEditors` (two booleans) | "readers only" -> `inheritViewers=true`. "writers only" -> `inheritEditors=true`. "readers and writers" -> both `true`. |
+| `inheritSigners` (enum) | `inheritViewers` + `inheritEditors` (two booleans) | "readers only" -> `inheritViewers=true` (view-only users sign, editors do not). "writers only" -> `inheritEditors=true`. "readers and writers" -> both `true`. See [Viewers vs. editors](using-the-macro.html#viewers-vs-editors). |
 | `maxSignatures: -1` | leave `maxSignatures` empty | -1 is not valid in Cloud; empty means unlimited |
 | `visibilityLimit: -1` | leave `visibilityLimit` empty | Same as above |
 | `signaturesVisible: always` | `signaturesVisible: ALWAYS` | Casing changed (uppercase in Cloud) |
